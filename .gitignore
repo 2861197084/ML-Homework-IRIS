@@ -1,0 +1,35 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Tool caches
+.uv-cache/
+.pytest_cache/
+.pytest_tmp/
+.test-output/
+pytest-cache-files-*/
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+
+# Local generated artifacts
+artifacts/
+libreoffice-install.log
+LibreOffice_*.msi
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.docx
+*.tmp
+
